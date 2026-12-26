@@ -1,0 +1,14 @@
+{
+    "BookNotFound": "Libro no encontrado",
+    "BookDeletedSuccessfully": "Libro eliminado correctamente",
+    "BookUpdatedSuccessfully": "Libro actualizado correctamente",
+    "BookNameRequired": "El nombre del libro es obligatorio",
+    "BookNameLengthValidation": "El nombre del libro debe tener entre 5 y 100 caracteres",
+    "PriceRequired": "El precio es obligatorio",
+    "PriceRangeValidation": "El precio debe estar entre 1 y 1000 dólares",
+    "StockCountRequired": "La cantidad en inventario es obligatoria",
+    "StockCountValidation": "La cantidad en inventario debe estar entre 1 y 255",
+    "ImageUrlRequired": "La URL de la imagen es obligatoria",
+    "ImageUrlValidation": "La URL de la imagen debe ser válida",
+    "InvalidBookId": "ID del libro no válido"
+}

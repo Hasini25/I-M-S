@@ -1,0 +1,14 @@
+{
+    "BookNotFound": "لم يتم العثور على الكتاب",
+    "BookDeletedSuccessfully": "تم حذف الكتاب بنجاح",
+    "BookUpdatedSuccessfully": "تم تحديث الكتاب بنجاح",
+    "BookNameRequired": "اسم الكتاب مطلوب",
+    "BookNameLengthValidation": "يجب أن يتراوح طول اسم الكتاب بين 5 و100 حرف",
+    "PriceRequired": "السعر مطلوب",
+    "PriceRangeValidation": "يجب أن يتراوح السعر بين 1 و1000 دولار",
+    "StockCountRequired": "كمية المخزون مطلوبة",
+    "StockCountValidation": "يجب أن تتراوح كمية المخزون بين 1 و255",
+    "ImageUrlRequired": "رابط الصورة مطلوب",
+    "ImageUrlValidation": "يجب أن يكون رابط الصورة صالحًا",
+    "InvalidBookId": "معرف الكتاب غير صالح"
+}

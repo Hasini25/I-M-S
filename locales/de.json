@@ -1,0 +1,14 @@
+{
+    "BookNotFound": "Buch nicht gefunden",
+    "BookDeletedSuccessfully": "Buch erfolgreich gelöscht",
+    "BookUpdatedSuccessfully": "Buch erfolgreich aktualisiert",
+    "BookNameRequired": "Der Buchname ist erforderlich",
+    "BookNameLengthValidation": "Der Buchname muss zwischen 5 und 100 Zeichen lang sein",
+    "PriceRequired": "Der Preis ist erforderlich",
+    "PriceRangeValidation": "Der Preis muss zwischen 1 und 1000 Dollar liegen",
+    "StockCountRequired": "Der Lagerbestand ist erforderlich",
+    "StockCountValidation": "Der Lagerbestand muss zwischen 1 und 255 liegen",
+    "ImageUrlRequired": "Die Bild-URL ist erforderlich",
+    "ImageUrlValidation": "Die Bild-URL muss gültig sein",
+    "InvalidBookId": "Ungültige Buch-ID"
+}
